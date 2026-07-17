@@ -27,7 +27,7 @@ const INITIAL_NOTES: NoteData[] = [
     meta: "May 2025 · Live Demo",
     description:
       "Delivered a fully functional, deployed nutrition-planning tool covering the complete workflow from body metrics to macro targets to meal planning — with zero backend infrastructure required",
-    tags: ["React", "Javascript","HTML","CSS", "Node.js"],
+    tags: ["React", "Javascript","HTML","CSS"],
     linkText: "View project →",
   },
   {
