@@ -19,7 +19,6 @@ const TERMINAL_MESSAGES = [
   "deploying...",
   "npm run dev",
   "fixing bugs",
-  "git push",
   "tests passed",
 ];
 
@@ -435,15 +434,16 @@ export default function Mascot() {
           >
             <text
               x="75"
-              y="84"
-              fontSize="10"
+
+              y="94"
+              fontSize="9"
             >
               {`> ${terminalMessage}`}
             </text>
 
             <text
               x="75"
-              y="103"
+              y="106"
               fontSize="9"
             >
               scanning code...
