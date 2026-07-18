@@ -38,6 +38,10 @@ function getBaseAudio(name: SoundName): HTMLAudioElement | null {
  * (e.g. before any user interaction) or on the server.
  */
 export function playSound(name: SoundName) {
+  if (typeof window === "undefined") return;
+  if (window.location.pathname !== "/") return;
+  if (document.visibilityState !== "visible") return;
+
   const base = getBaseAudio(name);
   if (!base) return;
 
